@@ -1,30 +1,26 @@
 # Yuting Liu — academic homepage
 
-A simple English academic homepage for Yuting Liu, PhD student in the Department of Mathematics at Imperial College London, supervised by Paolo Cascini.
+Public site: https://yutingliumath.github.io/
 
-The site consists of `index.html` (About only), `papers.html` (preprints), `talks.html` (past talks), and `contact.html` (contact), each including its own styles. The navigation opens each section on its own page. It uses no JavaScript, external fonts, tracking, build tools, or paid services. Open `index.html` in a browser to preview it. The layout adapts to desktop and mobile screens.
+Plain HTML and shared CSS, hosted on GitHub Pages from the `main` branch. No build step, external fonts, analytics, or runtime JavaScript. The JSON-LD scripts contain metadata only.
 
-## Publish with GitHub Pages
+## Pages
 
-1. Create a public repository named `yutingliumath.github.io` under the account `yutingliumath`.
-2. Upload `index.html`, `papers.html`, `talks.html`, `contact.html`, and `.nojekyll` to the root of its `main` branch. Do not upload the enclosing folder or the ZIP archive itself.
-3. Open **Settings → Pages**. Under **Build and deployment**, choose **Deploy from a branch**, then **main** and **/ (root)**, and save.
-4. Once GitHub reports a successful deployment, the site will be available at `https://yutingliumath.github.io/`.
+- `index.html`: About only, with biography, research interests, and CV link.
+- `papers.html`: Four preprints in reverse chronological order, with arXiv and PDF links.
+- `talks.html`: Talks and posters in one chronological list.
+- `cv.html`: Academic CV based on the supplied November 2026 CV, with the latest preprints. The print stylesheet supports browser printing.
+- `contact.html`: Email and academic affiliation.
+- `styles.css`: Shared responsive layout, typography, and print styles.
+- `robots.txt` and `sitemap.xml`: Public crawl instructions and canonical page list.
 
-If publishing under a different GitHub account, substitute that username in both the repository name and the site address. No changes to `index.html` are necessary.
+## Maintenance and search
 
-GitHub's official guide: https://docs.github.com/en/pages/quickstart
+Edit the HTML files directly and commit to `main`; GitHub Pages republishes them. Update shared profile information on all five pages, JSON-LD where applicable, and the corresponding sitemap last-modified dates. The root URL `/` is canonical for the homepage. Keep the `.nojekyll` marker.
 
-## Update the homepage
+The layout deliberately keeps papers and talks off the About page. Talk titles are omitted at the owner's request. No unverified photograph, Google Scholar profile, or ORCID is used. The CV omits a personal telephone number.
 
-Edit the relevant HTML file directly on GitHub and commit the change. GitHub Pages republishes after a successful build.
-
-- The shared profile is in the `identity` aside on each page. The biography and research interests are in the `about` section of `index.html`.
-- In `papers.html`, each preprint is one `<li class="paper">` in the `papers` section. Copy an existing entry to add another paper, and update its title, unique IDs, author list, year, status, arXiv link, and PDF link.
-- Edit `contact.html` to update the contact page. When changing the email, update all occurrences of `yuting.liu24@imperial.ac.uk`, including `mailto:` links.
-- Update the date in the footer after substantive changes.
-- Edit `talks.html` to update the talks page. Each talk is one `<li class="talk">`; list new talks in reverse chronological order.
-- A photo, CV link, or teaching section can be added later.
+To diagnose Google indexing, verify the URL-prefix property `https://yutingliumath.github.io/` in Google Search Console using its supplied HTML file or tag. Preserve the verification file or tag on future updates. Submit `sitemap.xml`, inspect the homepage and papers page, and request indexing if appropriate. A sitemap and valid metadata do not guarantee indexing or rankings.
 
 ## Content sources
 
@@ -41,15 +37,6 @@ Department: https://www.imperial.ac.uk/mathematics/
 
 Supervisor's institutional profile: https://profiles.imperial.ac.uk/p.cascini
 
-## 中文发布说明
-
-1. 在 GitHub 新建公开仓库，仓库名称填写 `yutingliumath.github.io`。
-2. 将 `index.html`、`papers.html`、`talks.html` 和 `contact.html` 上传到仓库最外层；不要把 ZIP 文件直接上传，也不要再套一层文件夹。`.nojekyll` 是可选的静态站点标记文件，若系统隐藏了它，上传四个 HTML 文件也可按 GitHub Pages 的默认流程发布。
-3. 在仓库的 **Settings → Pages** 中，将 Source 设为 **Deploy from a branch**，Branch 设为 **main**，文件夹设为 **/ (root)**，然后保存。
-4. 等待 GitHub 显示部署成功，再打开主页地址。
-
-以后添加论文时，只需编辑 `papers.html` 中现有的论文条目并保存。论文年份使用首次上传 arXiv 的年份；投稿状态独立标注。
-
 ## Talks: sources and date conventions
 
 The user confirmed giving talks at all three events. Event titles and links were checked on 1 November 2026. Their participation in the Westlake conference is supplied by the user; the organizer's archived speaker list is not treated as an exhaustive programme.
@@ -59,3 +46,8 @@ The user confirmed giving talks at all three events. Event titles and links were
 - May 2026: **SinG School in Geometry: Birational Geometry of Foliations**, University of Trento, Italy. The school ran 25–29 May and lists Yuting Liu among its lecturers. The individual presentation title and date were not supplied; the public page displays the month only. Official school page: https://sites.google.com/unitn.it/sing-trento/home
 
 Individual talk titles are not displayed. No slides, invitation status, or individual talk dates have been invented.
+
+
+## December 2026 layout and CV update
+
+The biography, education, research descriptions, awards, and teaching are based on the supplied academic CV. The 2025 Pisa poster was supplied by the owner. Fellowships and awards precede conferences and talks; no unpublished abundance results are included. No new journal submission or acceptance status is inferred.
