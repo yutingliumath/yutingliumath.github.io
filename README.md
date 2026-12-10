@@ -28,10 +28,11 @@ Edit the relevant HTML file directly on GitHub and commit the change. GitHub Pag
 
 ## Content sources
 
-The name, affiliation, supervisor, research interests, contact email, and submission statuses were supplied by Yuting Liu. The two papers are listed as submitted to a journal; no journal name or acceptance is implied.
+The name, affiliation, supervisor, research interests, contact email, and submission statuses were supplied by Yuting Liu. The two earlier papers retain the submission statuses supplied by Yuting Liu; no journal name or acceptance is implied. The new algebraic integrability paper is listed as a preprint without an inferred submission status.
 
-Paper titles, authors, and initial arXiv years were checked on 1 November 2026:
+Paper metadata was updated on 11 December 2026:
 
+- **Algebraic Integrability of p-Closed Corank One Foliations**, arXiv:2611.39254 (2026): https://arxiv.org/abs/2611.39254
 - **Holonomy and Integrability of p-Closed Foliations**, arXiv:2608.26813 (2026): https://arxiv.org/abs/2608.26813
 - **Positivity of exterior products of tangent bundles and their subsheaves**, arXiv:2310.19315 (2023, revised in 2026): https://arxiv.org/abs/2310.19315
 
