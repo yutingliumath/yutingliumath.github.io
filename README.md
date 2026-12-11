@@ -9,14 +9,14 @@ Plain HTML and shared CSS, hosted on GitHub Pages from the `main` branch. No bui
 - `index.html`: About only, with biography, research interests, and CV link.
 - `papers.html`: Four preprints in reverse chronological order, with arXiv and PDF links.
 - `talks.html`: Talks and posters in one chronological list.
-- `cv.html`: Academic CV based on the supplied November 2026 CV, with the latest preprints. The print stylesheet supports browser printing.
+- `files/Yuting_Liu_CV.pdf`: A compact academic CV based on the supplied November 2026 CV, updated to include all four preprints. CV links open this PDF directly; there is no CV webpage.
 - `contact.html`: Email and academic affiliation.
 - `styles.css`: Shared responsive layout, typography, and print styles.
 - `robots.txt` and `sitemap.xml`: Public crawl instructions and canonical page list.
 
 ## Maintenance and search
 
-Edit the HTML files directly and commit to `main`; GitHub Pages republishes them. Update shared profile information on all five pages, JSON-LD where applicable, and the corresponding sitemap last-modified dates. The root URL `/` is canonical for the homepage. Keep the `.nojekyll` marker.
+Edit the HTML files directly and commit to `main`; GitHub Pages republishes them. Update shared profile information on all four HTML pages, JSON-LD where applicable, and the corresponding sitemap last-modified dates. The root URL `/` is canonical for the homepage. Keep the `.nojekyll` marker.
 
 The layout deliberately keeps papers and talks off the About page. Talk titles are omitted at the owner's request. No unverified photograph, Google Scholar profile, or ORCID is used. The CV omits a personal telephone number.
 
